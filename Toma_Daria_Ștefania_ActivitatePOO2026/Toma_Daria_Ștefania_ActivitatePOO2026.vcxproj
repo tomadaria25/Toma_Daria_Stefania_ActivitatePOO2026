@@ -142,7 +142,14 @@
     <ClCompile Include="SEMINAR02.cpp" />
     <ClCompile Include="SEMINAR03.cpp" />
     <ClCompile Include="SEMINAR05.cpp" />
+    <ClCompile Include="Seminar10.cpp" />
     <ClCompile Include="Seminar4.cpp" />
+    <ClCompile Include="SEMINAR06.cpp" />
+    <ClCompile Include="Seminar8.cpp" />
+    <ClCompile Include="Seminar9.cpp" />
+    <ClCompile Include="TEST 2.cpp" />
+    <ClCompile Include="TEST 3.cpp" />
+    <ClCompile Include="TEST1.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
